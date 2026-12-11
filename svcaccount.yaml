@@ -3,5 +3,3 @@ kind: ServiceAccount
 metadata:
   name: sa-s3-access
   namespace: ml
-secrets:
-- name: s3-secret
